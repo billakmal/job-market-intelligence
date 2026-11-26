@@ -7,16 +7,17 @@ An exploratory data analysis project examining the 2023 global job market for da
 
 ## Project Overview
 
-The data analytics industry includes several related roles, such as Business Analyst, Data Analyst, Data Engineer, and Data Scientist. Although these positions share some technical requirements, their job demand, salary levels, and required skills can differ.
+The job market is constantly evolving, making it important for aspiring data professionals to understand which skills are most demanded, how salaries differ across roles, and what employment opportunities are available.
 
-This project analyzes job postings to identify these differences and provide insights into the skills and qualifications commonly requested by employers.
+This project analyzes global job postings to answer the following questions:
 
-**Key Objectives**
-- Analyze job demand across different data-related professions and countries.
-- Explore annual and hourly salary distributions.
-- Identify the most frequently requested skills for Data Analyst positions.
-- Compare skill requirements across related data professions.
-- Examine whether salary distributions differ significantly between selected job categories.
+- How is demand distributed across different data-related roles?
+- Which countries have the highest number of job postings?
+- What employment types are most common?
+- Which technical skills are most frequently requested for Data Analyst positions?
+- How do skill requirements differ between Data Analyst, Data Scientist, Data Engineer, and Business Analyst roles?
+- How do salaries compare across these roles?
+- How are Data Analyst annual salaries distributed?
 
 ## Tools & Technologies
 
@@ -144,6 +145,48 @@ Statistical methods:
 - Holm correction for multiple comparisons.
 - Rank-biserial correlation for effect size.
 
+### 6. Interactive Dashboard Development
+
+Built an interactive Power BI dashboard consisting of three pages:
+
+#### 1. Job Market Overview
+
+Provides a general overview of the global job market.
+
+Key metrics and visualizations:
+
+- Total job postings.
+- Data Analyst job postings.
+- Country coverage.
+- Remote job opportunities.
+- Job demand by category.
+- Monthly Data Analyst job posting trends.
+- Top countries by job postings.
+- Employment type distribution.
+
+#### 2. Data Analyst Skill Demand
+
+Explores the technical skills required for Data Analyst positions.
+
+Key metrics and visualizations:
+
+- Most demanded Data Analyst skill.
+- Top five Data Analyst skills.
+- Skill demand comparison across job categories.
+- Most common Data Analyst skill combinations.
+
+#### 3. Salary Intelligence
+
+Compares salary levels across different data-related roles.
+
+Key metrics and visualizations:
+
+- Data Analyst median annual salary.
+- Data Analyst median hourly salary.
+- Median annual salary by job role.
+- Median hourly salary by job role.
+- Data Analyst annual salary distribution.
+
 ## Key Findings
 
 ### Job Market Demand
@@ -195,14 +238,21 @@ All six pairwise comparisons were statistically significant after Holm correctio
 
 These findings describe associations in the dataset and do not establish that job category alone determines salary.
 
-## Dashboard
+## Dashboard Preview
 
 The Power BI dashboard presents the main findings through interactive visualizations.
 
-**Dashboard pages:**
-1. Overview — job posting volume, geographic distribution, and employment trends.
-2. Skills Analysis — most requested skills and comparisons across job categories.
-3. Salary Analysis — salary distributions and comparisons across roles.
+### 1. Job Market Overview
+
+![Job Market Overview Dashboard](images/01_job_overview_dashboard.png)
+
+### 2. Data Analyst Skill Demand
+
+![Data Analyst Skill Demand Dashboard](images/02_skill_demand_dashboard.png)
+
+### 2. Salary Intelligence
+
+![Salary Intelligence Dashboard](images/03_salary_intelligence_dashboard.png)
 
 Dashboard screenshots will be available in the `images/` directory.
 
