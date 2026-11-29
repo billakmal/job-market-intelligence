@@ -244,15 +244,15 @@ The Power BI dashboard presents the main findings through interactive visualizat
 
 ### 1. Job Market Overview
 
-![Job Market Overview Dashboard](images/01_job_overview_dashboard.png)
+![Job Market Overview Dashboard](sql/dashboard/screenshots/01_job_overview_dashboard.png)
 
 ### 2. Data Analyst Skill Demand
 
-![Data Analyst Skill Demand Dashboard](images/02_skill_demand_dashboard.png)
+![Data Analyst Skill Demand Dashboard](sql/dashboard/screenshots/02_skill_demand_dashboard.png)
 
 ### 2. Salary Intelligence
 
-![Salary Intelligence Dashboard](images/03_salary_intelligence_dashboard.png)
+![Salary Intelligence Dashboard](sql/dashboard/screenshots/03_salary_intelligence_dashboard.png)
 
 Dashboard screenshots will be available in the `images/` directory.
 
